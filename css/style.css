@@ -163,6 +163,36 @@ a { color: var(--color-primary); }
   font-size: 1.125rem;
 }
 
+/* ---------- USP-balk (korte voordelen, direct onder de hero) ---------- */
+.usp-bar {
+  padding-block: calc(var(--spacing-unit) * 3);
+  background-color: var(--color-primary);
+  color: var(--color-on-primary);
+}
+
+.usp-bar__list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(16rem, 1fr));
+  gap: calc(var(--spacing-unit) * 2);
+}
+
+.usp-bar__item {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: calc(var(--spacing-unit) * 1);
+  font-weight: 600;
+}
+
+.usp-bar__icon {
+  flex: none;
+  width: 1.25em;
+  height: 1.25em;
+}
+
 /* ---------- Subpagina-kop (één h1 per pagina, ook zonder hero) ---------- */
 .page-header__title {
   margin: 0;
